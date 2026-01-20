@@ -1,0 +1,1 @@
+# BI_snap_data_metabase
